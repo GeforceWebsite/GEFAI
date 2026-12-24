@@ -1,3 +1,4 @@
+
 {
   "schema_version": 1,
   "models": [
@@ -7,8 +8,8 @@
       "version": "1.0.0",
       "description": "",
       "sha256": {
-        "config.json": "f8deb785dc57d550d9463e223849a21a00d6e8f68e926cb815db7bd44b8deddc",
-        "vocabulary.json": "86a26e4771020d843c935f07db8271af710531750e134deb7bd44b8deddc",
+        "config.json": "f8ca9ed1690e7e86edbf9774a51caccc3af132ac282546c91c21e2968e9472e2",
+        "vocabulary.json": "e04bf47415f16919e71e817cb53e4e2a19cf4f0b40c265efa3c28a4f9e278723",
         "model.safetensors": "2614dd98e653f01da2a1c2583dff3f83f93ad573c223c5201dce891c918760e6"
       }
     }
