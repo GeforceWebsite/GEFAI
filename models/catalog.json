@@ -8,7 +8,7 @@
       "description": "",
       "sha256": {
         "config.json": "f8deb785dc57d550d9463e223849a21a00d6e8f68e926cb815db7bd44b8deddc",
-        "vocabulary.json": "86a26e4771020d843c935f07db8271af710531750e134deb6faeef2731406699",
+        "vocabulary.json": "86a26e4771020d843c935f07db8271af710531750e134deb7bd44b8deddc",
         "model.safetensors": "2614dd98e653f01da2a1c2583dff3f83f93ad573c223c5201dce891c918760e6"
       }
     }
